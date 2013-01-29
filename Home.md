@@ -4,3 +4,4 @@ locally and more. Easily.
 + [[Installation and Usage]]
 + [[Frequently Asked Questions]]
 + [[Changelog]]
++ [[Copyright and License]]
