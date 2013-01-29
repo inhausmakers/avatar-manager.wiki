@@ -7,5 +7,6 @@ Plugin Directory!
 
 + [[Installation and Usage]]
 + [[Frequently Asked Questions]]
++ [[Get Involved]]
 + [[Changelog]]
 + [[Copyright and License]]
