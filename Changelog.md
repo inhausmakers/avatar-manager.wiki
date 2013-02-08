@@ -1,3 +1,7 @@
+**1.2.1**
+
++ Action and filter hooks.
+
 **1.2.0**
 
 + Media states.
