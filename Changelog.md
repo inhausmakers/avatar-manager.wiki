@@ -1,3 +1,7 @@
+**1.2.2**
+
++ Minor bug fixes.
+
 **1.2.1**
 
 + Action and filter hooks.
