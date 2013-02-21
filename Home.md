@@ -11,6 +11,7 @@ Directory](http://wordpress.org/extend/plugins/avatar-manager/)!
 
 + [[Installation and Usage]]
 + [[Frequently Asked Questions]]
++ [[How It's Made]]
 + [[Get Involved]]
 + [[Changelog]]
 + [[Copyright and License]]
