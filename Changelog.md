@@ -1,3 +1,8 @@
+**1.3.0**
+
++ XML-RPC support.
++ Minor bug fixes.
+
 **1.2.2**
 
 + Minor bug fixes.
