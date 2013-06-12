@@ -7,11 +7,12 @@ workflow, on-demand image generation and custom user permissions under a native
 interface. Say hello to the Avatar Manager plugin.
 
 To get started, check out Avatar Manager on [WordPress Plugin
-Directory](http://wordpress.org/extend/plugins/avatar-manager/)!
+Directory](http://wordpress.org/plugins/avatar-manager/)!
 
 + [[Installation and Usage]]
 + [[Frequently Asked Questions]]
 + [[How It's Made]]
 + [[Get Involved]]
 + [[Changelog]]
++ [[Contributors]]
 + [[Copyright and License]]
