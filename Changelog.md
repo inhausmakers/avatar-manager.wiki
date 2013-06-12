@@ -1,3 +1,9 @@
+**1.4.0**
+
++ Front-end support.
++ Russian localization.
++ Minor bug fixes.
+
 **1.3.0**
 
 + XML-RPC support.
