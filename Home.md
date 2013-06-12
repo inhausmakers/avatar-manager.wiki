@@ -10,10 +10,10 @@ To get started, check out Avatar Manager on [WordPress Plugin
 Directory](http://wordpress.org/plugins/avatar-manager/)!
 
 + [[Installation and Usage]]
-+ [[Frequently Asked Questions]]
 + [[How It's Made]]
 + [[Get Involved]]
 + [[Authors]]
 + [[Contributors]]
 + [[Copyright and License]]
++ [[Frequently Asked Questions]]
 + [[Changelog]]
