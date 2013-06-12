@@ -9,7 +9,9 @@ interface. Say hello to the Avatar Manager plugin.
 To get started, check out Avatar Manager on [WordPress Plugin
 Directory](http://wordpress.org/plugins/avatar-manager/)!
 
++ [[Get Started]]
 + [[Installation and Usage]]
++ [[Versioning]]
 + [[How It's Made]]
 + [[Get Involved]]
 + [[Authors]]
