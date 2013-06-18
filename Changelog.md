@@ -1,3 +1,8 @@
+**1.5.0**
+
++ Multisite support.
++ Dutch localization.
+
 **1.4.0**
 
 + Front-end support.
