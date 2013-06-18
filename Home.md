@@ -15,7 +15,7 @@ Directory](http://wordpress.org/plugins/avatar-manager/)!
 + [[How It's Made]]
 + [[Get Involved]]
 + [[Authors]]
-+ [[Contributors]]
++ [[Contributing Developers]]
 + [[Copyright and License]]
 + [[Frequently Asked Questions]]
 + [[Changelog]]
