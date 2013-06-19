@@ -2,6 +2,7 @@
 
 + Multisite support.
 + Dutch localization.
++ Afrikaans localization.
 
 **1.4.0**
 
