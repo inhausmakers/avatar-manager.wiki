@@ -1,3 +1,8 @@
+**1.5.1**
+
++ Minified script files.
++ Minor bug fixes.
+
 **1.5.0**
 
 + Multisite support.
