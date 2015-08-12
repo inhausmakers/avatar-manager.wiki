@@ -1,3 +1,10 @@
+**1.6.0**
+
++ Media Library support.
++ Action and filter hooks.
++ Brazilian Portuguese localization.
++ Major bug fixes.
+
 **1.5.1**
 
 + Minified script files.
