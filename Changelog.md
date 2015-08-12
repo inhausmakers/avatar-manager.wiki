@@ -3,6 +3,7 @@
 + Media Library support.
 + Action and filter hooks.
 + Brazilian Portuguese localization.
++ French localization.
 + Major bug fixes.
 
 **1.5.1**
