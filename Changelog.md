@@ -2,6 +2,7 @@
 
 + Updated minified files.
 + Grunt tasks.
++ Mexican Spanish localization.
 + Minor bug fixes.
 
 **1.6.0**
