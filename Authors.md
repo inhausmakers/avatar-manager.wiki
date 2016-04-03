@@ -1,4 +1,4 @@
 **Cătălin Dogaru**
 
-+ http://twitter.com/resourcestream
-+ http://github.com/cdog
+* https://profiles.wordpress.org/cdog
+* https://github.com/cdog
